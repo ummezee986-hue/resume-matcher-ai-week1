@@ -1,0 +1,301 @@
+candidate_id,city,years_exp,raw_skills,resume_text
+C001,Karachi,10,Python,Skills: Python
+C002,Lahore,3,Java|python ,"Skills: Java, python "
+C003,Islamabad,9,Python|React|Excel|python ,"Skills: Python, React, Excel, python "
+C004,Rawalpindi,8,Python|JavaScript|NodeJS|SQL|Node.js,"Skills: Python, JavaScript, NodeJS, SQL, Node.js"
+C005,Rawalpindi,3,Node.js|Python|SQL|python ,"Skills: Node.js, Python, SQL, python "
+C006,Karachi,5,Java|JavaScript|SQL,"Skills: Java, JavaScript, SQL"
+C007,Lahore,1,SQL,Skills: SQL
+C008,Rawalpindi,5,Node.js|Python|NodeJS,"Skills: Node.js, Python, NodeJS"
+C009,Lahore,8,SQL,Skills: SQL
+C010,Lahore,8,NodeJS|JavaScript|React,"Skills: NodeJS, JavaScript, React"
+C011,Lahore,0,JavaScript|Node.js,"Skills: JavaScript, Node.js"
+C012,Karachi,3,SQL,Skills: SQL
+C013,Islamabad,7,Java|NodeJS|React,"Skills: Java, NodeJS, React"
+C014,Islamabad,10,python |Java|Node.js,"Skills: python , Java, Node.js"
+C015,Islamabad,2,SQL|Node.js|NodeJS|React,"Skills: SQL, Node.js, NodeJS, React"
+C016,Lahore,10,Python|JavaScript|SQL,"Skills: Python, JavaScript, SQL"
+C017,Karachi,5,Node.js|python |Excel|React,"Skills: Node.js, python , Excel, React"
+C018,Islamabad,3,SQL|Excel|python |Java,"Skills: SQL, Excel, python , Java"
+C019,Rawalpindi,3,React|Node.js|NodeJS|Excel|JavaScript,"Skills: React, Node.js, NodeJS, Excel, JavaScript"
+C020,Lahore,5,Java|Excel,"Skills: Java, Excel"
+C021,Islamabad,0,,Skills: 
+C022,Rawalpindi,10,SQL|python ,"Skills: SQL, python "
+C023,Karachi,6,Excel|Node.js|React|Python|NodeJS,"Skills: Excel, Node.js, React, Python, NodeJS"
+C024,Islamabad,10,python |Node.js|JavaScript,"Skills: python , Node.js, JavaScript"
+C025,Islamabad,7,Node.js,Skills: Node.js
+C026,Islamabad,8,Node.js,Skills: Node.js
+C027,Karachi,2,Java|Python|Node.js,"Skills: Java, Python, Node.js"
+C028,Karachi,7,python ,Skills: python 
+C029,Lahore,4,Python|JavaScript,"Skills: Python, JavaScript"
+C030,Rawalpindi,1,python |Java|React|NodeJS,"Skills: python , Java, React, NodeJS"
+C031,Islamabad,8,Node.js|SQL,"Skills: Node.js, SQL"
+C032,Karachi,8,Node.js|SQL,"Skills: Node.js, SQL"
+C033,Karachi,7,Excel|python |React|SQL|Python,"Skills: Excel, python , React, SQL, Python"
+C034,Islamabad,0,React|JavaScript,"Skills: React, JavaScript"
+C035,Lahore,0,,Skills: 
+C036,Karachi,3,Python,Skills: Python
+C037,Islamabad,1,JavaScript|Node.js|NodeJS|React|python ,"Skills: JavaScript, Node.js, NodeJS, React, python "
+C038,Islamabad,9,Excel|JavaScript|SQL|React|NodeJS,"Skills: Excel, JavaScript, SQL, React, NodeJS"
+C039,Karachi,1,SQL,Skills: SQL
+C040,Lahore,6,Excel|Python|NodeJS|SQL,"Skills: Excel, Python, NodeJS, SQL"
+C041,Lahore,0,NodeJS,Skills: NodeJS
+C042,Islamabad,3,JavaScript|Excel,"Skills: JavaScript, Excel"
+C043,Islamabad,6,Node.js|Excel,"Skills: Node.js, Excel"
+C044,Lahore,1,React|python |Python|NodeJS,"Skills: React, python , Python, NodeJS"
+C045,Rawalpindi,1,Java|SQL,"Skills: Java, SQL"
+C046,Islamabad,7,SQL|Python,"Skills: SQL, Python"
+C047,Karachi,6,SQL,Skills: SQL
+C048,Islamabad,7,SQL|Excel|python ,"Skills: SQL, Excel, python "
+C049,Karachi,4,Python|React,"Skills: Python, React"
+C050,Rawalpindi,0,,Skills: 
+C051,Lahore,8,Java|Python|Node.js|Excel|python ,"Skills: Java, Python, Node.js, Excel, python "
+C052,Rawalpindi,9,JavaScript,Skills: JavaScript
+C053,Karachi,1,JavaScript|Python|Node.js|Excel|React,"Skills: JavaScript, Python, Node.js, Excel, React"
+C054,Karachi,4,NodeJS|JavaScript,"Skills: NodeJS, JavaScript"
+C055,Karachi,6,Node.js|Excel,"Skills: Node.js, Excel"
+C056,Lahore,1,Excel,Skills: Excel
+C057,Islamabad,1,JavaScript|Node.js|python |Java|Python,"Skills: JavaScript, Node.js, python , Java, Python"
+C058,Karachi,5,Java|Excel|SQL,"Skills: Java, Excel, SQL"
+C059,Karachi,9,Python|Node.js|NodeJS|React|python ,"Skills: Python, Node.js, NodeJS, React, python "
+C060,Islamabad,1,React,Skills: React
+C061,Karachi,4,JavaScript|NodeJS|python ,"Skills: JavaScript, NodeJS, python "
+C062,Rawalpindi,8,Node.js|Python|Excel|NodeJS,"Skills: Node.js, Python, Excel, NodeJS"
+C063,Karachi,4,Python,Skills: Python
+C064,Rawalpindi,2,Java|Excel|Node.js,"Skills: Java, Excel, Node.js"
+C065,Lahore,8,python ,Skills: python 
+C066,Rawalpindi,2,Python|NodeJS|Node.js|SQL|python ,"Skills: Python, NodeJS, Node.js, SQL, python "
+C067,Karachi,2,Node.js,Skills: Node.js
+C068,Islamabad,0,JavaScript,Skills: JavaScript
+C069,Rawalpindi,10,NodeJS,Skills: NodeJS
+C070,Islamabad,9,JavaScript|Java,"Skills: JavaScript, Java"
+C071,Karachi,6,Java,Skills: Java
+C072,Lahore,6,Node.js|Java,"Skills: Node.js, Java"
+C073,Islamabad,6,Excel,Skills: Excel
+C074,Islamabad,3,NodeJS|Node.js|SQL|python ,"Skills: NodeJS, Node.js, SQL, python "
+C075,Karachi,0,JavaScript|SQL,"Skills: JavaScript, SQL"
+C076,Karachi,4,Node.js,Skills: Node.js
+C077,Islamabad,10,SQL|NodeJS|Python|React|Java,"Skills: SQL, NodeJS, Python, React, Java"
+C078,Rawalpindi,9,Python|python |Node.js,"Skills: Python, python , Node.js"
+C079,Islamabad,5,SQL|python |JavaScript,"Skills: SQL, python , JavaScript"
+C080,Lahore,4,SQL,Skills: SQL
+C081,Karachi,8,JavaScript|NodeJS|React|Python|Java,"Skills: JavaScript, NodeJS, React, Python, Java"
+C082,Karachi,10,Node.js,Skills: Node.js
+C083,Islamabad,10,NodeJS|SQL|React|Java,"Skills: NodeJS, SQL, React, Java"
+C084,Karachi,3,SQL|Java|Node.js|React,"Skills: SQL, Java, Node.js, React"
+C085,Karachi,6,Python|Node.js|Java|python |JavaScript,"Skills: Python, Node.js, Java, python , JavaScript"
+C086,Islamabad,7,Excel|JavaScript|Node.js|React,"Skills: Excel, JavaScript, Node.js, React"
+C087,Karachi,10,Node.js,Skills: Node.js
+C088,Islamabad,1,Node.js|JavaScript,"Skills: Node.js, JavaScript"
+C089,Islamabad,2,Python,Skills: Python
+C090,Islamabad,7,python |Excel|JavaScript|NodeJS|Node.js,"Skills: python , Excel, JavaScript, NodeJS, Node.js"
+C091,Lahore,6,SQL|JavaScript|python |NodeJS,"Skills: SQL, JavaScript, python , NodeJS"
+C092,Rawalpindi,1,JavaScript|Java|SQL|NodeJS,"Skills: JavaScript, Java, SQL, NodeJS"
+C093,Rawalpindi,0,JavaScript|python ,"Skills: JavaScript, python "
+C094,Rawalpindi,2,React|NodeJS|SQL|JavaScript,"Skills: React, NodeJS, SQL, JavaScript"
+C095,Islamabad,8,Java|Excel|JavaScript|React,"Skills: Java, Excel, JavaScript, React"
+C096,Islamabad,10,React|Excel|NodeJS,"Skills: React, Excel, NodeJS"
+C097,Karachi,4,python |Node.js|React|Java,"Skills: python , Node.js, React, Java"
+C098,Islamabad,5,python |Java|React|SQL|JavaScript,"Skills: python , Java, React, SQL, JavaScript"
+C099,Rawalpindi,3,SQL,Skills: SQL
+C100,Rawalpindi,5,Excel|SQL|Python|python |JavaScript,"Skills: Excel, SQL, Python, python , JavaScript"
+C101,Rawalpindi,9,SQL,Skills: SQL
+C102,Rawalpindi,0,Node.js,Skills: Node.js
+C103,Rawalpindi,6,React|JavaScript|Excel|python |Java,"Skills: React, JavaScript, Excel, python , Java"
+C104,Karachi,7,SQL,Skills: SQL
+C105,Lahore,10,Java|Excel|python |Node.js,"Skills: Java, Excel, python , Node.js"
+C106,Rawalpindi,6,Python|python |NodeJS|JavaScript|Excel,"Skills: Python, python , NodeJS, JavaScript, Excel"
+C107,Rawalpindi,2,Node.js,Skills: Node.js
+C108,Karachi,5,Excel|NodeJS,"Skills: Excel, NodeJS"
+C109,Lahore,6,SQL|Node.js|React,"Skills: SQL, Node.js, React"
+C110,Lahore,7,React,Skills: React
+C111,Lahore,5,python |Python,"Skills: python , Python"
+C112,Islamabad,3,Python|Java,"Skills: Python, Java"
+C113,Karachi,2,python |JavaScript|Excel|NodeJS,"Skills: python , JavaScript, Excel, NodeJS"
+C114,Karachi,5,python |Java,"Skills: python , Java"
+C115,Rawalpindi,1,Python|Node.js|Excel|NodeJS|JavaScript,"Skills: Python, Node.js, Excel, NodeJS, JavaScript"
+C116,Lahore,3,JavaScript,Skills: JavaScript
+C117,Karachi,4,python |Python|Java|Node.js|JavaScript,"Skills: python , Python, Java, Node.js, JavaScript"
+C118,Lahore,1,NodeJS|Python|SQL|JavaScript|React,"Skills: NodeJS, Python, SQL, JavaScript, React"
+C119,Islamabad,6,Excel|Java|JavaScript,"Skills: Excel, Java, JavaScript"
+C120,Rawalpindi,8,React|Excel|JavaScript,"Skills: React, Excel, JavaScript"
+C121,Lahore,9,NodeJS|JavaScript|SQL,"Skills: NodeJS, JavaScript, SQL"
+C122,Rawalpindi,4,JavaScript|Excel|Node.js|SQL,"Skills: JavaScript, Excel, Node.js, SQL"
+C123,Karachi,5,Excel,Skills: Excel
+C124,Karachi,2,JavaScript|NodeJS|SQL|Java,"Skills: JavaScript, NodeJS, SQL, Java"
+C125,Islamabad,4,Node.js|Python|React|python |Excel,"Skills: Node.js, Python, React, python , Excel"
+C126,Rawalpindi,6,React|JavaScript|NodeJS|Excel,"Skills: React, JavaScript, NodeJS, Excel"
+C127,Karachi,7,python ,Skills: python 
+C128,Karachi,3,JavaScript|Node.js|NodeJS|Excel,"Skills: JavaScript, Node.js, NodeJS, Excel"
+C129,Karachi,7,React|NodeJS|JavaScript|Excel|Node.js,"Skills: React, NodeJS, JavaScript, Excel, Node.js"
+C130,Lahore,5,Node.js|React|Java|python ,"Skills: Node.js, React, Java, python "
+C131,Islamabad,3,python |Java|React,"Skills: python , Java, React"
+C132,Islamabad,7,React|Node.js|Python,"Skills: React, Node.js, Python"
+C133,Karachi,4,NodeJS|Java,"Skills: NodeJS, Java"
+C134,Karachi,0,React|Java,"Skills: React, Java"
+C135,Karachi,0,,Skills: 
+C136,Rawalpindi,2,python |Python|Node.js|Java,"Skills: python , Python, Node.js, Java"
+C137,Rawalpindi,7,NodeJS|Java|Python|Excel,"Skills: NodeJS, Java, Python, Excel"
+C138,Rawalpindi,1,SQL,Skills: SQL
+C139,Lahore,1,Python|Java|python |Node.js|Excel,"Skills: Python, Java, python , Node.js, Excel"
+C140,Rawalpindi,3,React,Skills: React
+C141,Rawalpindi,9,JavaScript|SQL|React|Excel|Java,"Skills: JavaScript, SQL, React, Excel, Java"
+C142,Karachi,4,Python|python |SQL|Excel|NodeJS,"Skills: Python, python , SQL, Excel, NodeJS"
+C143,Islamabad,10,Java,Skills: Java
+C144,Rawalpindi,2,python |Java|Python|JavaScript|NodeJS,"Skills: python , Java, Python, JavaScript, NodeJS"
+C145,Karachi,4,JavaScript,Skills: JavaScript
+C146,Islamabad,4,python |JavaScript|Java|NodeJS,"Skills: python , JavaScript, Java, NodeJS"
+C147,Islamabad,6,React,Skills: React
+C148,Lahore,10,Node.js|Java,"Skills: Node.js, Java"
+C149,Karachi,0,,Skills: 
+C150,Rawalpindi,9,Node.js|Excel|Python|JavaScript|Java,"Skills: Node.js, Excel, Python, JavaScript, Java"
+C151,Lahore,4,React|Excel|JavaScript|Python|Node.js,"Skills: React, Excel, JavaScript, Python, Node.js"
+C152,Islamabad,6,Node.js|Python|Excel,"Skills: Node.js, Python, Excel"
+C153,Rawalpindi,10,Python|Node.js|Excel|React|python ,"Skills: Python, Node.js, Excel, React, python "
+C154,Rawalpindi,8,Node.js|Java|React|JavaScript,"Skills: Node.js, Java, React, JavaScript"
+C155,Lahore,1,NodeJS|SQL|Java|Excel,"Skills: NodeJS, SQL, Java, Excel"
+C156,Rawalpindi,2,SQL|Excel|Java,"Skills: SQL, Excel, Java"
+C157,Lahore,8,Excel,Skills: Excel
+C158,Rawalpindi,5,NodeJS|python |SQL,"Skills: NodeJS, python , SQL"
+C159,Rawalpindi,8,React,Skills: React
+C160,Karachi,6,JavaScript,Skills: JavaScript
+C161,Islamabad,9,Excel|Python|python |Java,"Skills: Excel, Python, python , Java"
+C162,Islamabad,4,Excel|python |Python|NodeJS,"Skills: Excel, python , Python, NodeJS"
+C163,Rawalpindi,2,React|Python|Node.js,"Skills: React, Python, Node.js"
+C164,Lahore,1,python |Excel,"Skills: python , Excel"
+C165,Karachi,10,Excel|Node.js,"Skills: Excel, Node.js"
+C166,Islamabad,6,Excel|JavaScript|React|Node.js,"Skills: Excel, JavaScript, React, Node.js"
+C167,Lahore,6,React|Java,"Skills: React, Java"
+C168,Karachi,4,NodeJS|Node.js|SQL|Python,"Skills: NodeJS, Node.js, SQL, Python"
+C169,Karachi,4,Excel|Java|JavaScript|Node.js|SQL,"Skills: Excel, Java, JavaScript, Node.js, SQL"
+C170,Islamabad,5,React|SQL|JavaScript|Java|python ,"Skills: React, SQL, JavaScript, Java, python "
+C171,Rawalpindi,9,JavaScript|SQL|Python|Java,"Skills: JavaScript, SQL, Python, Java"
+C172,Karachi,6,Java|Excel|Python|python ,"Skills: Java, Excel, Python, python "
+C173,Islamabad,1,python |Excel|Python|NodeJS,"Skills: python , Excel, Python, NodeJS"
+C174,Karachi,6,python |Excel,"Skills: python , Excel"
+C175,Rawalpindi,5,SQL|python |React|Java|Node.js,"Skills: SQL, python , React, Java, Node.js"
+C176,Islamabad,5,React|Python|Node.js|Excel,"Skills: React, Python, Node.js, Excel"
+C177,Lahore,10,JavaScript|python |React,"Skills: JavaScript, python , React"
+C178,Islamabad,10,Excel,Skills: Excel
+C179,Karachi,4,Python,Skills: Python
+C180,Karachi,0,NodeJS,Skills: NodeJS
+C181,Islamabad,6,JavaScript|SQL,"Skills: JavaScript, SQL"
+C182,Islamabad,2,python |SQL,"Skills: python , SQL"
+C183,Rawalpindi,7,Java|JavaScript|Excel|NodeJS|React,"Skills: Java, JavaScript, Excel, NodeJS, React"
+C184,Karachi,4,Excel,Skills: Excel
+C185,Karachi,10,Java|python |JavaScript|React|Node.js,"Skills: Java, python , JavaScript, React, Node.js"
+C186,Islamabad,10,Node.js|Excel|SQL|Java,"Skills: Node.js, Excel, SQL, Java"
+C187,Karachi,6,python |JavaScript|Excel|Node.js,"Skills: python , JavaScript, Excel, Node.js"
+C188,Rawalpindi,9,Node.js|Python|SQL,"Skills: Node.js, Python, SQL"
+C189,Rawalpindi,4,Python,Skills: Python
+C190,Islamabad,4,NodeJS|JavaScript,"Skills: NodeJS, JavaScript"
+C191,Lahore,9,Java|python |NodeJS,"Skills: Java, python , NodeJS"
+C192,Lahore,4,Python|NodeJS|Excel|python ,"Skills: Python, NodeJS, Excel, python "
+C193,Islamabad,4,SQL|Java|python ,"Skills: SQL, Java, python "
+C194,Islamabad,8,React|Node.js|SQL,"Skills: React, Node.js, SQL"
+C195,Rawalpindi,4,Node.js|NodeJS|SQL|Python,"Skills: Node.js, NodeJS, SQL, Python"
+C196,Karachi,1,JavaScript|SQL,"Skills: JavaScript, SQL"
+C197,Rawalpindi,1,Python|Node.js|Excel|React,"Skills: Python, Node.js, Excel, React"
+C198,Islamabad,5,SQL|NodeJS|Python,"Skills: SQL, NodeJS, Python"
+C199,Karachi,7,React,Skills: React
+C200,Karachi,9,python |Excel,"Skills: python , Excel"
+C201,Karachi,10,python |Java|Python|SQL,"Skills: python , Java, Python, SQL"
+C202,Islamabad,7,python ,Skills: python 
+C203,Karachi,8,SQL|Excel,"Skills: SQL, Excel"
+C204,Rawalpindi,10,SQL|Java|JavaScript|NodeJS|Python,"Skills: SQL, Java, JavaScript, NodeJS, Python"
+C205,Islamabad,9,Node.js|Python|NodeJS|Java,"Skills: Node.js, Python, NodeJS, Java"
+C206,Karachi,7,JavaScript|NodeJS|Python|Excel,"Skills: JavaScript, NodeJS, Python, Excel"
+C207,Islamabad,8,Python|SQL|Java,"Skills: Python, SQL, Java"
+C208,Lahore,1,python |JavaScript|NodeJS|SQL,"Skills: python , JavaScript, NodeJS, SQL"
+C209,Islamabad,0,JavaScript,Skills: JavaScript
+C210,Islamabad,9,python |JavaScript,"Skills: python , JavaScript"
+C211,Islamabad,3,Java|Python|React,"Skills: Java, Python, React"
+C212,Islamabad,2,Node.js|Java|Python|NodeJS|SQL,"Skills: Node.js, Java, Python, NodeJS, SQL"
+C213,Karachi,0,JavaScript,Skills: JavaScript
+C214,Karachi,0,,Skills: 
+C215,Rawalpindi,0,,Skills: 
+C216,Rawalpindi,8,python ,Skills: python 
+C217,Islamabad,7,React|python |JavaScript,"Skills: React, python , JavaScript"
+C218,Karachi,9,React,Skills: React
+C219,Rawalpindi,7,Python,Skills: Python
+C220,Lahore,6,python |Excel|NodeJS|JavaScript,"Skills: python , Excel, NodeJS, JavaScript"
+C221,Karachi,1,Java|python |Excel,"Skills: Java, python , Excel"
+C222,Karachi,9,React|NodeJS|JavaScript|Node.js|Excel,"Skills: React, NodeJS, JavaScript, Node.js, Excel"
+C223,Islamabad,7,SQL|python |React|NodeJS|Python,"Skills: SQL, python , React, NodeJS, Python"
+C224,Rawalpindi,6,JavaScript|SQL|Java|React,"Skills: JavaScript, SQL, Java, React"
+C225,Rawalpindi,6,NodeJS,Skills: NodeJS
+C226,Rawalpindi,5,NodeJS|Java|React,"Skills: NodeJS, Java, React"
+C227,Lahore,1,python ,Skills: python 
+C228,Islamabad,6,NodeJS,Skills: NodeJS
+C229,Karachi,8,React,Skills: React
+C230,Karachi,10,SQL,Skills: SQL
+C231,Karachi,10,Python|Node.js|Excel|Java,"Skills: Python, Node.js, Excel, Java"
+C232,Islamabad,1,React|JavaScript|python |NodeJS|Excel,"Skills: React, JavaScript, python , NodeJS, Excel"
+C233,Karachi,1,React|NodeJS|Python,"Skills: React, NodeJS, Python"
+C234,Karachi,9,SQL|Python,"Skills: SQL, Python"
+C235,Karachi,0,,Skills: 
+C236,Islamabad,4,NodeJS|Python|python ,"Skills: NodeJS, Python, python "
+C237,Lahore,9,python |Java|NodeJS|SQL,"Skills: python , Java, NodeJS, SQL"
+C238,Islamabad,1,JavaScript|SQL|React|Excel|Java,"Skills: JavaScript, SQL, React, Excel, Java"
+C239,Islamabad,5,NodeJS|python |Python,"Skills: NodeJS, python , Python"
+C240,Rawalpindi,2,Python|python |Java|JavaScript|NodeJS,"Skills: Python, python , Java, JavaScript, NodeJS"
+C241,Lahore,9,SQL|Node.js|python |Excel,"Skills: SQL, Node.js, python , Excel"
+C242,Rawalpindi,5,python |Node.js|NodeJS|SQL,"Skills: python , Node.js, NodeJS, SQL"
+C243,Lahore,8,Python|JavaScript|Excel,"Skills: Python, JavaScript, Excel"
+C244,Karachi,0,,Skills: 
+C245,Karachi,3,Node.js|React,"Skills: Node.js, React"
+C246,Rawalpindi,1,Excel,Skills: Excel
+C247,Karachi,2,SQL|JavaScript,"Skills: SQL, JavaScript"
+C248,Lahore,1,Python|SQL|React|JavaScript,"Skills: Python, SQL, React, JavaScript"
+C249,Karachi,5,SQL|React|NodeJS|Excel|JavaScript,"Skills: SQL, React, NodeJS, Excel, JavaScript"
+C250,Rawalpindi,1,Python|NodeJS|python |Node.js,"Skills: Python, NodeJS, python , Node.js"
+C251,Lahore,5,SQL,Skills: SQL
+C252,Karachi,3,SQL|python |JavaScript|Java,"Skills: SQL, python , JavaScript, Java"
+C253,Lahore,3,Java|python |Node.js,"Skills: Java, python , Node.js"
+C254,Islamabad,8,JavaScript|NodeJS|Java|Excel|python ,"Skills: JavaScript, NodeJS, Java, Excel, python "
+C255,Islamabad,1,Node.js|JavaScript,"Skills: Node.js, JavaScript"
+C256,Rawalpindi,9,python |Java,"Skills: python , Java"
+C257,Islamabad,7,Excel|NodeJS|SQL|React|Java,"Skills: Excel, NodeJS, SQL, React, Java"
+C258,Rawalpindi,7,Excel,Skills: Excel
+C259,Lahore,10,Node.js|Python|Java,"Skills: Node.js, Python, Java"
+C260,Karachi,4,Excel|Python|React|Java,"Skills: Excel, Python, React, Java"
+C261,Rawalpindi,1,React,Skills: React
+C262,Karachi,7,React|Python|JavaScript|Node.js|python ,"Skills: React, Python, JavaScript, Node.js, python "
+C263,Lahore,9,React|Java|Python|JavaScript,"Skills: React, Java, Python, JavaScript"
+C264,Islamabad,5,React,Skills: React
+C265,Rawalpindi,0,,Skills: 
+C266,Rawalpindi,7,React|Java|Excel|SQL|NodeJS,"Skills: React, Java, Excel, SQL, NodeJS"
+C267,Karachi,6,Python|NodeJS|React,"Skills: Python, NodeJS, React"
+C268,Islamabad,1,SQL|Node.js|Java|NodeJS|Excel,"Skills: SQL, Node.js, Java, NodeJS, Excel"
+C269,Karachi,5,Java,Skills: Java
+C270,Rawalpindi,4,Java|python |React|Node.js,"Skills: Java, python , React, Node.js"
+C271,Rawalpindi,10,Java|python |NodeJS,"Skills: Java, python , NodeJS"
+C272,Islamabad,8,Python|NodeJS|Java,"Skills: Python, NodeJS, Java"
+C273,Islamabad,3,Excel|JavaScript|python ,"Skills: Excel, JavaScript, python "
+C274,Lahore,2,Node.js,Skills: Node.js
+C275,Islamabad,8,React|Python|NodeJS|Java|Node.js,"Skills: React, Python, NodeJS, Java, Node.js"
+C276,Islamabad,9,Java|React|python |NodeJS,"Skills: Java, React, python , NodeJS"
+C277,Karachi,7,SQL,Skills: SQL
+C278,Rawalpindi,10,Excel|Node.js,"Skills: Excel, Node.js"
+C279,Karachi,3,JavaScript|Node.js|SQL|React|python ,"Skills: JavaScript, Node.js, SQL, React, python "
+C280,Rawalpindi,10,Excel|React|SQL|Java|JavaScript,"Skills: Excel, React, SQL, Java, JavaScript"
+C281,Lahore,2,Java|Node.js,"Skills: Java, Node.js"
+C282,Lahore,10,NodeJS|python |React|Node.js,"Skills: NodeJS, python , React, Node.js"
+C283,Karachi,4,Java,Skills: Java
+C284,Karachi,7,Java|SQL|Python|python |JavaScript,"Skills: Java, SQL, Python, python , JavaScript"
+C285,Rawalpindi,0,Python,Skills: Python
+C286,Karachi,8,JavaScript|SQL|Python,"Skills: JavaScript, SQL, Python"
+C287,Lahore,3,NodeJS,Skills: NodeJS
+C288,Karachi,10,Java|React|Python,"Skills: Java, React, Python"
+C289,Lahore,7,Excel|React,"Skills: Excel, React"
+C290,Islamabad,1,Node.js,Skills: Node.js
+C291,Karachi,2,React|SQL|Python|Java|python ,"Skills: React, SQL, Python, Java, python "
+C292,Rawalpindi,1,JavaScript,Skills: JavaScript
+C293,Lahore,10,Excel|python |Python|JavaScript|Node.js,"Skills: Excel, python , Python, JavaScript, Node.js"
+C294,Karachi,10,JavaScript|Java|Excel|React|Python,"Skills: JavaScript, Java, Excel, React, Python"
+C295,Karachi,3,SQL|Java|NodeJS|React|Python,"Skills: SQL, Java, NodeJS, React, Python"
+C296,Rawalpindi,1,React|Python|JavaScript|SQL|Excel,"Skills: React, Python, JavaScript, SQL, Excel"
+C297,Lahore,5,Python|NodeJS|SQL,"Skills: Python, NodeJS, SQL"
+C298,Islamabad,5,python |NodeJS,"Skills: python , NodeJS"
+C299,Karachi,0,React,Skills: React
+C300,Islamabad,10,Excel|React,"Skills: Excel, React"

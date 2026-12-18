@@ -1,0 +1,61 @@
+job_id,title,required_skills,preferred_skills,created_at
+J001,Data Analyst,python ,Python|Node.js,2026-01-01T00:00:00
+J002,Web Developer,JavaScript,NodeJS,2026-01-04T00:00:00
+J003,Web Developer,SQL|Excel|Java,JavaScript,2026-01-07T00:00:00
+J004,Machine Learning Engineer,Python|NodeJS,python |NodeJS,2026-01-10T00:00:00
+J005,Machine Learning Engineer,Excel|SQL,Java|Excel,2026-01-13T00:00:00
+J006,Python Developer,React|Node.js,SQL,2026-01-16T00:00:00
+J007,Web Developer,Java|Node.js,python |React,2026-01-19T00:00:00
+J008,Web Developer,Node.js|React|JavaScript,Java|Excel,2026-01-22T00:00:00
+J009,Python Developer,Python|NodeJS,Node.js|Python,2026-01-25T00:00:00
+J010,Data Analyst,SQL|NodeJS|Node.js,Python,2026-01-28T00:00:00
+J011,Web Developer,Excel|Python|python ,JavaScript,2026-01-31T00:00:00
+J012,Web Developer,SQL|Python,Excel,2026-02-03T00:00:00
+J013,Web Developer,Excel|python ,React,2026-02-06T00:00:00
+J014,Python Developer,NodeJS|Node.js,python ,2026-02-09T00:00:00
+J015,Web Developer,Java|Excel|Node.js,React|python ,2026-02-12T00:00:00
+J016,Python Developer,Excel|JavaScript,Excel|JavaScript,2026-02-15T00:00:00
+J017,Python Developer,python ,Java|Excel,2026-02-18T00:00:00
+J018,Software Engineer,NodeJS|React|Excel,React,2026-02-21T00:00:00
+J019,Software Engineer,Node.js|Java,NodeJS,2026-02-24T00:00:00
+J020,Data Analyst,python ,Java,2026-02-27T00:00:00
+J021,Software Engineer,Python|NodeJS,Excel|Java,2026-03-02T00:00:00
+J022,Software Engineer,python ,SQL|Excel,2026-03-05T00:00:00
+J023,Python Developer,SQL|python ,NodeJS,2026-03-08T00:00:00
+J024,Software Engineer,Excel|NodeJS,React,2026-03-11T00:00:00
+J025,Python Developer,Java,React|Python,2026-03-14T00:00:00
+J026,Data Analyst,Java|Node.js|python ,NodeJS,2026-03-17T00:00:00
+J027,Data Analyst,React|Node.js,Node.js,2026-03-20T00:00:00
+J028,Software Engineer,React|Node.js|python ,React|python ,2026-03-23T00:00:00
+J029,Python Developer,Java|React|python ,Python|React,2026-03-26T00:00:00
+J030,Software Engineer,Node.js,SQL,2026-03-29T00:00:00
+J031,Data Analyst,Python|Excel|NodeJS,Node.js|Excel,2026-04-01T00:00:00
+J032,Data Analyst,SQL|Node.js|JavaScript,Python,2026-04-04T00:00:00
+J033,Software Engineer,SQL|Excel,JavaScript|NodeJS,2026-04-07T00:00:00
+J034,Data Analyst,NodeJS,NodeJS|SQL,2026-04-10T00:00:00
+J035,Python Developer,React|python ,JavaScript|Excel,2026-04-13T00:00:00
+J036,Python Developer,Excel|JavaScript,python ,2026-04-16T00:00:00
+J037,Web Developer,SQL|React,Java,2026-04-19T00:00:00
+J038,Software Engineer,NodeJS|JavaScript|SQL,Excel,2026-04-22T00:00:00
+J039,Machine Learning Engineer,Excel|Node.js,Python|python ,2026-04-25T00:00:00
+J040,Web Developer,Excel|JavaScript|python ,Python|React,2026-04-28T00:00:00
+J041,Machine Learning Engineer,Excel|Node.js,python ,2026-05-01T00:00:00
+J042,Python Developer,Node.js,SQL|NodeJS,2026-05-04T00:00:00
+J043,Python Developer,Python|JavaScript,React|Node.js,2026-05-07T00:00:00
+J044,Python Developer,React|Excel,python |Java,2026-05-10T00:00:00
+J045,Software Engineer,NodeJS|React,Java|JavaScript,2026-05-13T00:00:00
+J046,Web Developer,SQL|Python|Excel,Java,2026-05-16T00:00:00
+J047,Data Analyst,React|Excel,React,2026-05-19T00:00:00
+J048,Software Engineer,NodeJS|Java,Node.js|NodeJS,2026-05-22T00:00:00
+J049,Web Developer,React|Excel|NodeJS,Excel|Python,2026-05-25T00:00:00
+J050,Web Developer,python |SQL,Python|Excel,2026-05-28T00:00:00
+J051,Data Analyst,JavaScript|Python|Node.js,Java|SQL,2026-05-31T00:00:00
+J052,Python Developer,JavaScript|Python|Node.js,JavaScript,2026-06-03T00:00:00
+J053,Data Analyst,NodeJS|SQL,SQL,2026-06-06T00:00:00
+J054,Software Engineer,React|Excel,Java,2026-06-09T00:00:00
+J055,Web Developer,React,Excel|SQL,2026-06-12T00:00:00
+J056,Web Developer,Excel,React|NodeJS,2026-06-15T00:00:00
+J057,Data Analyst,Excel|JavaScript|python ,React|Node.js,2026-06-18T00:00:00
+J058,Web Developer,Node.js|JavaScript,NodeJS|Excel,2026-06-21T00:00:00
+J059,Data Analyst,Node.js|React|Python,SQL|NodeJS,2026-06-24T00:00:00
+J060,Machine Learning Engineer,Python|Node.js,NodeJS,2026-06-27T00:00:00
